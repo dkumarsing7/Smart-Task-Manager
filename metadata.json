@@ -1,0 +1,6 @@
+{
+  "name": "Smart Task Manager",
+  "description": "A full-stack task management web app with role-based access (Admin, Manager, User) and token-based authentication. This is a frontend prototype demonstrating the UI and UX.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
